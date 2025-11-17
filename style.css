@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    
+}
+
+.modulo_A{
+    
+        width: 15%;
+        height: 60vh;
+        background-color: rgb(226, 185, 110);
+        display: flex;
+        flex-direction: row;
+        justify-content: end;
+        gap: 20px;
+        
+}
+
+.modulo_B{
+    width: 85%;
+    height: 40vh;
+    background-color: rgb(33, 137, 163);
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start ;
+       
+}
+
+.modulo_D{
+
+
+   display: flex;
+   text-align: left;
+   background-color: aquamarine;
+   width: 85%;
+   margin-top: -300px;
+
+    
+}
+
+.tarjetas{
+    display: flex;
+   text-align: left;
+   background-color: rgb(25, 46, 116);
+   width: 100%;
+   height: 100%;
+}
